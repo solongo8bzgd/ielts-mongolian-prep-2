@@ -1,0 +1,59 @@
+{
+    "part1": [
+        {
+            "question": "Where is your hometown?",
+            "translation": "Таны төрсөн нутаг хаана байдаг вэ?"
+        },
+        {
+            "question": "What do you like about your hometown?",
+            "translation": "Таны төрсөн нутагт юу таалагддаг вэ?"
+        },
+        {
+            "question": "Is there anything you dislike about your hometown?",
+            "translation": "Таны төрсөн нутагт таалагдахгүй зүйл байдаг уу?"
+        },
+        {
+            "question": "Do you work or are you a student?",
+            "translation": "Та ажиллагсад уу, оюутан уу?"
+        },
+        {
+            "question": "What do you like about your job/studies?",
+            "translation": "Таны ажил/сургалтанд юу таалагддаг вэ?"
+        }
+    ],
+    "part2": [
+        {
+            "topic": "Describe a memorable trip you have taken",
+            "prompt": "You should say:\n- where you went\n- who you went with\n- what you did\nand explain why it was memorable.",
+            "translation": "Аялсан дурсамжтай аялалаа дүрсэл\nТа:\n- хаашаа явааг\n- хэнтэйгээ явааг\n- юу хийсэнээ\nяагаад дурсамжтай болсныг тайлбарла."
+        },
+        {
+            "topic": "Describe a person who has influenced you",
+            "prompt": "You should say:\n- who the person is\n- how you know this person\n- what this person does\nand explain why this person has influenced you.",
+            "translation": "Нөлөөлсөн хүнийг дүрсэл\nТа:\n- хэн болохыг\n- энэ хүнтэй хэрхэн танилцсан\n- энэ хүн юу хийдэг\nяагаад энэ хүн танд нөлөөлснийг тайлбарла."
+        },
+        {
+            "topic": "Describe a book you recently read",
+            "prompt": "You should say:\n- what the book is\n- what it is about\n- why you read it\nand explain how you felt about it.",
+            "translation": "Саяхан уншсан номоо дүрсэл\nТа:\n- ямар ном болохыг\n- юуны тухай болохыг\n- яагаад уншсан\nнэмж тайлбарла."
+        }
+    ],
+    "part3": [
+        {
+            "question": "Why do people enjoy traveling?",
+            "translation": "Яагаад хүмүүс аялалд дуртай вэ?"
+        },
+        {
+            "question": "How has tourism changed in recent years?",
+            "translation": "Сүүлийн жилүүдэд аялал жуулчлал хэрхэн өөрчлөгдсөн бэ?"
+        },
+        {
+            "question": "What are the benefits of reading books?",
+            "translation": "Ном уншихын ашиг тус юу вэ?"
+        },
+        {
+            "question": "Do you think printed books will disappear in the future?",
+            "translation": "Ирээдүйд хэвлэмэл ном үгүй болно гэж бодож байна уу?"
+        }
+    ]
+}

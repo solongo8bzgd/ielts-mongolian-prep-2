@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Practice for Mongolian Students</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IELTS Speaking Practice</h1>
+            <p>For Mongolian Students</p>
+        </header>
+
+        <div class="language-selector">
+            <button id="englishBtn" class="active">English</button>
+            <button id="mongolianBtn">Монгол</button>
+        </div>
+
+        <div class="test-selection">
+            <h2 id="testTypeTitle">Select Test Type</h2>
+            <div class="test-options">
+                <button id="fullTestBtn" class="test-btn">Full Speaking Test</button>
+                <button id="part1Btn" class="test-btn">Part 1 Only</button>
+                <button id="part2Btn" class="test-btn">Part 2 Only</button>
+                <button id="part3Btn" class="test-btn">Part 3 Only</button>
+            </div>
+        </div>
+
+        <div id="testContainer" class="hidden">
+            <div id="part1Container" class="test-part hidden">
+                <h2>Part 1: Introduction and Interview</h2>
+                <div id="part1Questions" class="questions-container"></div>
+            </div>
+
+            <div id="part2Container" class="test-part hidden">
+                <h2>Part 2: Long Turn</h2>
+                <div id="part2Card" class="cue-card">
+                    <h3 id="part2Topic"></h3>
+                    <p id="part2Prompt"></p>
+                </div>
+                <div class="timer">
+                    <span id="part2Timer">01:00</span>
+                </div>
+                <button id="startPart2Btn" class="action-btn">Start Recording</button>
+                <button id="stopPart2Btn" class="action-btn hidden">Stop Recording</button>
+            </div>
+
+            <div id="part3Container" class="test-part hidden">
+                <h2>Part 3: Discussion</h2>
+                <div id="part3Questions" class="questions-container"></div>
+            </div>
+
+            <div class="recording-controls">
+                <button id="startRecordingBtn" class="action-btn">Start Recording Answers</button>
+                <button id="stopRecordingBtn" class="action-btn hidden">Stop Recording</button>
+                <button id="submitTestBtn" class="action-btn hidden">Submit Test</button>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="hidden">
+            <h2>Your IELTS Speaking Band Score</h2>
+            <div class="band-score">
+                <div class="score-circle">
+                    <span id="overallBand">0.0</span>
+                </div>
+                <p class="score-label">Overall Band Score</p>
+            </div>
+
+            <div class="criteria-scores">
+                <div class="criteria">
+                    <h3>Fluency and Coherence</h3>
+                    <div class="score-bar">
+                        <div id="fluencyBar" class="bar-fill" style="width: 0%"></div>
+                        <span id="fluencyScore" class="score-number">0</span>
+                    </div>
+                </div>
+                <div class="criteria">
+                    <h3>Lexical Resource</h3>
+                    <div class="score-bar">
+                        <div id="lexicalBar" class="bar-fill" style="width: 0%"></div>
+                        <span id="lexicalScore" class="score-number">0</span>
+                    </div>
+                </div>
+                <div class="criteria">
+                    <h3>Grammatical Range and Accuracy</h3>
+                    <div class="score-bar">
+                        <div id="grammarBar" class="bar-fill" style="width: 0%"></div>
+                        <span id="grammarScore" class="score-number">0</span>
+                    </div>
+                </div>
+                <div class="criteria">
+                    <h3>Pronunciation</h3>
+                    <div class="score-bar">
+                        <div id="pronunciationBar" class="bar-fill" style="width: 0%"></div>
+                        <span id="pronunciationScore" class="score-number">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feedback-section">
+                <h3>Feedback</h3>
+                <div id="feedbackContent" class="feedback-content"></div>
+            </div>
+
+            <button id="newTestBtn" class="action-btn">Start New Test</button>
+        </div>
+
+        <div class="audio-player hidden">
+            <audio id="recordedAudio" controls></audio>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
